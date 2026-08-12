@@ -1,9 +1,8 @@
 - 👋 Hi, I’m @xrutabaga
-- 👀 I’m interested in ... getting help/guidance to functions and coding in C++
-- 🌱 I’m currently learning ... C++
-- 📫 How to reach me ... yzmv3uif2@mozmail.com
-- 
-- ⚡ Fun fact: ... I have very little clue what I'm doing, but actively learning and would love help!
+- Python!
+- Games!
+- Code?
+- I suck
 
 <!---
 xrutabaga/xrutabaga is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
