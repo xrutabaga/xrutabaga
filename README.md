@@ -1,8 +1,4 @@
-- 👋 Hi, I’m @xrutabaga
-- Python!
-- Games!
-- Code?
-- I suck
+Open Source Pope
 
 <!---
 xrutabaga/xrutabaga is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
